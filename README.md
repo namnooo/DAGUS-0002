@@ -34,7 +34,7 @@ Tahap **perancangan**. Dokumen dibuat bertahap, satu berkas per tahap. Belum ada
 
 | No | Berkas | Isi | Status |
 |---|---|---|---|
-| 00 | [Sampul dan Indeks](docs/md/00_Sampul_dan_Indeks.md) | Sampul, ringkasan proyek, daftar dokumen | Draf |
+| 00 | [Sampul dan Indeks](docs/md/00.md) | Sampul, ringkasan proyek, daftar dokumen | Draf |
 | 01 | Sinopsis | Logline, premis, tema, nada, aturan konten | Belum dibuat |
 | 02 | Tokoh dan Peran | Tokoh utama, keluarga, teman, pelaku, orang dewasa | Belum dibuat |
 | 03 | Gameplay | Core loop, statistik, mekanik inti | Belum dibuat |
